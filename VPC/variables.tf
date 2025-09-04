@@ -18,3 +18,18 @@ variable "az2" {
   description = "This is avaialability zone2"
 }
 
+variable "private-cidr-1" {
+  type = string
+  description = "This is the private cidr 1"
+}
+
+variable "private-cidr-2" {
+  type = string
+  description = "This is the private cidr 2"
+}
+
+variable "public-cidr-1" {
+  type = string
+  description = "This is the public cidr 1"
+}
+

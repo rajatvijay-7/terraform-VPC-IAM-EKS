@@ -3,7 +3,7 @@
 
 resource "aws_subnet" "my-vpc-subnet-pub-1" {
   vpc_id            = aws_vpc.my-vpc.id
-  cidr_block        = "10.0.0.64/27"
+  cidr_block        = var.public-cidr-1
   availability_zone = var.az1
   tags = {
     Name = "my-vpc-subnet-public-1" // always use Name = ""    not use name = "" as a tag

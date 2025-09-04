@@ -3,7 +3,7 @@
 
 resource "aws_subnet" "my-vpc-subnet-priv-1" {
   vpc_id            = aws_vpc.my-vpc.id
-  cidr_block        = "10.0.0.0/27"
+  cidr_block        = var.private-cidr-1
   availability_zone = var.az1
   tags = {
     Name = "my-vpc-subnet-private-1"
@@ -12,7 +12,7 @@ resource "aws_subnet" "my-vpc-subnet-priv-1" {
 
 resource "aws_subnet" "my-vpc-subnet-priv-2" {
   vpc_id            = aws_vpc.my-vpc.id
-  cidr_block        = "10.0.0.32/27"
+  cidr_block        = var.private-cidr-2
   availability_zone = var.az2
   tags = {
     Name = "my-vpc-subnet-private-2"

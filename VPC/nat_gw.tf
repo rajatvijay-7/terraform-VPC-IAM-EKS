@@ -1,3 +1,5 @@
+## Create Elastic IP ##
+
 resource "aws_eip" "elastic_ip" {
   domain = "vpc"
 
@@ -6,6 +8,7 @@ resource "aws_eip" "elastic_ip" {
   }
 }
 
+## Create NAT Gateway ##
 
 resource "aws_nat_gateway" "my-nat-gw" {
 

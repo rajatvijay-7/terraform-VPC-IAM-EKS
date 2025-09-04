@@ -1,3 +1,5 @@
+## Create Security Groups ##
+
 resource "aws_security_group" "my-sg-1" {
     vpc_id = aws_vpc.my-vpc.id
 
